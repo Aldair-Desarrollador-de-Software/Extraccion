@@ -1,81 +1,156 @@
 <div align="center">
 
-# Phishing – Proyecto educativo de ciberseguridad
+# 🔎 Extracción
 
-**Demostración visual de páginas de inicio de sesión para estudiar la suplantación de identidad (phishing).**
+**Herramienta para la extracción, limpieza y almacenamiento de datos de forma automatizada.**
 
-![Categoría](https://img.shields.io/badge/Categoría-Ciberseguridad-red)
-![Enfoque](https://img.shields.io/badge/Enfoque-Educativo-blue)
-![Estado](https://img.shields.io/badge/Proyecto-Demostración-informational)
+![Estado](https://img.shields.io/badge/estado-en%20desarrollo-yellow)
+![Lenguaje](https://img.shields.io/badge/lenguaje-Java%20%7C%20Python-blue)
+![Licencia](https://img.shields.io/badge/licencia-MIT-green)
+![PRs](https://img.shields.io/badge/PRs-bienvenidos-brightgreen)
 
 </div>
 
-## Descripción
+---
 
-Este repositorio reúne ejemplos de páginas web inspiradas en interfaces de inicio de sesión conocidas. Su propósito es apoyar el aprendizaje sobre cómo puede presentarse la suplantación de identidad en Internet y ayudar a reconocer señales de sitios engañosos.
+## 📑 Tabla de contenido
 
-Las capturas incluidas documentan la apariencia visual de las demostraciones. No representan páginas oficiales de las plataformas mencionadas.
-
-## Capturas del proyecto
-
-### Facebook
-![Captura de la demostración visual de Facebook](capturas/facebook.webp)
-
-### Google
-![Captura de la demostración visual de Google](capturas/google.webp)
-
-### Snapchat
-![Captura de la demostración visual de Snapchat](capturas/snapchat.webp)
-
-## Estructura del repositorio
-
-```text
-Phishing/
-├── SnapChat/
-├── facebook/
-├── google/
-├── capturas/
-│   ├── facebook.webp
-│   ├── google.webp
-│   └── snapchat.webp
-└── README.md
-```
-
-## Objetivos de aprendizaje
-
-- Comprender qué es el phishing y cómo funciona la suplantación de identidad.
-- Reconocer señales visuales y técnicas de páginas sospechosas.
-- Analizar los riesgos de introducir información en sitios no verificados.
-- Promover hábitos de navegación seguros.
-
-## Uso responsable
-
-Este material debe utilizarse únicamente con fines educativos y en un entorno controlado.
-
-- No publiques ni distribuyas las páginas como si fueran servicios oficiales.
-- No solicites, captures ni almacenes contraseñas, códigos de verificación u otras credenciales reales.
-- Utiliza exclusivamente datos ficticios en las demostraciones.
-- No envíes enlaces a personas para inducirlas a introducir información.
-- Respeta la privacidad, las marcas y los términos de servicio de terceros.
-
-## Cómo protegerse del phishing
-
-1. Comprueba cuidadosamente el dominio antes de iniciar sesión.
-2. Evita abrir enlaces inesperados recibidos por correo o mensajería.
-3. Accede a los servicios escribiendo su dirección oficial o usando la aplicación oficial.
-4. Activa la autenticación multifactor.
-5. Nunca compartas contraseñas ni códigos de verificación.
-
-## Autor
-
-**Aldair – Desarrollador de Software**
-
-GitHub: [Aldair-Desarrollador-de-Software](https://github.com/Aldair-Desarrollador-de-Software)
-
-## Repositorio
-
-[Phishing en GitHub](https://github.com/Aldair-Desarrollador-de-Software/Phishing)
+- [Descripción](#-descripción)
+- [Características](#-características)
+- [Tecnologías](#-tecnologías)
+- [Requisitos previos](#-requisitos-previos)
+- [Instalación](#-instalación)
+- [Uso](#-uso)
+- [Estructura del proyecto](#-estructura-del-proyecto)
+- [Configuración](#-configuración)
+- [Roadmap](#-roadmap)
+- [Contribuir](#-contribuir)
+- [Licencia](#-licencia)
+- [Autor](#-autor)
 
 ---
 
-*Proyecto académico de concientización sobre phishing y seguridad digital.*
+## 📖 Descripción
+
+**Extracción** es un proyecto que permite obtener datos desde una o varias fuentes (archivos, APIs, páginas web o bases de datos), procesarlos y exportarlos en un formato estructurado y listo para su análisis.
+
+> Objetivo: reducir el trabajo manual de recolección de datos y garantizar resultados consistentes, reproducibles y fáciles de integrar con otros sistemas.
+
+## ✨ Características
+
+- ✅ Extracción automatizada desde múltiples fuentes
+- ✅ Limpieza y normalización de los datos obtenidos
+- ✅ Exportación a formatos como CSV, JSON o base de datos
+- ✅ Manejo de errores y registro de eventos (logs)
+- ✅ Código modular y fácil de extender
+
+## 🛠️ Tecnologías
+
+| Categoría | Herramienta |
+|-----------|-------------|
+| Lenguaje | Java / Python |
+| Gestión de dependencias | Maven / pip |
+| Control de versiones | Git y GitHub |
+| Base de datos (opcional) | MySQL / PostgreSQL |
+
+## 📋 Requisitos previos
+
+Antes de comenzar, asegúrate de tener instalado:
+
+- [Git](https://git-scm.com/)
+- [Java JDK 17+](https://adoptium.net/) o [Python 3.10+](https://www.python.org/)
+- Maven o pip, según el lenguaje del proyecto
+
+## 🚀 Instalación
+
+```bash
+# 1. Clonar el repositorio
+git clone https://github.com/Aldair-Desarrollador-de-Software/Extraccion.git
+
+# 2. Entrar a la carpeta del proyecto
+cd Extraccion
+
+# 3. Instalar dependencias
+# Python
+pip install -r requirements.txt
+# Java (Maven)
+mvn clean install
+```
+
+## ▶️ Uso
+
+```bash
+# Python
+python main.py
+
+# Java
+mvn exec:java
+```
+
+**Ejemplo de salida:**
+
+```json
+{
+  "id": 1,
+  "titulo": "Ejemplo",
+  "fecha": "2026-12-12"
+}
+```
+
+## 📂 Estructura del proyecto
+
+```text
+Extraccion/
+├── src/            # Código fuente
+├── data/           # Datos de entrada y salida
+├── tests/          # Pruebas
+├── docs/           # Documentación adicional
+├── README.md
+└── LICENSE
+```
+
+## ⚙️ Configuración
+
+Si el proyecto usa variables de entorno, crea un archivo `.env` en la raíz:
+
+```env
+FUENTE_URL=https://ejemplo.com/datos
+SALIDA_FORMATO=csv
+DB_HOST=localhost
+DB_USER=usuario
+DB_PASSWORD=contraseña
+```
+
+> ⚠️ Nunca subas tu archivo `.env` al repositorio. Agrégalo al `.gitignore`.
+
+## 🗺️ Roadmap
+
+- [x] Extracción básica de datos
+- [ ] Soporte para más fuentes
+- [ ] Pruebas unitarias
+- [ ] Interfaz de línea de comandos (CLI)
+- [ ] Dockerización
+
+## 🤝 Contribuir
+
+Las contribuciones son bienvenidas:
+
+1. Haz un *fork* del proyecto
+2. Crea una rama: `git checkout -b feature/nueva-funcionalidad`
+3. Haz tus cambios y *commit*: `git commit -m "feat: agrega nueva funcionalidad"`
+4. Sube la rama: `git push origin feature/nueva-funcionalidad`
+5. Abre un *Pull Request*
+
+## 📄 Licencia
+
+Distribuido bajo la licencia **MIT**. Consulta el archivo [LICENSE](LICENSE) para más información.
+
+## 👨‍💻 Autor
+
+**Aldair** – Desarrollador de Software
+
+- GitHub: [@Aldair-Desarrollador-de-Software](https://github.com/Aldair-Desarrollador-de-Software)
+
+---
+
+<div align="center">⭐ Si este proyecto te fue útil, dale una estrella al repositorio ⭐</div>
